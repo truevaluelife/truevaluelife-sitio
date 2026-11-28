@@ -1,0 +1,9 @@
+# Sitio público de TrueValue Life LLC.
+# Importante: no bloquear a Stripe ni a los buscadores.
+User-agent: *
+Allow: /
+
+User-agent: Stripe
+Allow: /
+
+Sitemap: https://truevaluelife.com/sitemap.xml
