@@ -1,0 +1,4 @@
+PROVISIONAL (1/12/2026 10:52 PM ET): Andrés vio un defecto en la punta derecha de la franja roja del TVL.
+Marketing está corrigiendo el SVG maestro y regenerando todo. Estos archivos NO son finales.
+No usar para capturas finales ni publicar. Se vuelven a copiar con los MISMOS nombres cuando Marketing confirme.
+Rama marca-oa266 (no main): GitHub Pages solo publica main.
