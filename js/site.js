@@ -33,8 +33,9 @@
     var fromQuery = paramLang();
     var saved = null;
     try { saved = localStorage.getItem(STORAGE_KEY); } catch (e) {}
-    var lang = fromQuery || (supported[saved] ? saved : "es");
-    setLang(lang, !fromQuery);
+    var def = document.documentElement.getAttribute("data-default-lang");
+    var lang = fromQuery || (supported[saved] ? saved : (supported[def] ? def : "es"));
+    setLang(lang, !fromQuery && !def);
   }
 
   function money(amount) {
